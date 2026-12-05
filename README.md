@@ -1,5 +1,7 @@
 # Zoo Management API
 
+**Русский** · [English](README.en.md)
+
 ## Описание проекта
 
 Учебный REST API на .NET 8 для учёта животных и вольеров, регистрации переводов между вольерами, расписания кормления и статистики. Проект использует Clean Architecture и Domain-Driven Design.
