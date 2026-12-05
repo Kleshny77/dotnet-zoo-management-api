@@ -1,11 +1,8 @@
-# Zoo Management System
+# Zoo Management API
 
 ## Описание проекта
 
-Система управления зоопарком - это веб-приложение, реализованное с использованием .NET 8.0 и следующих архитектурных принципов:
-- Clean Architecture
-- Domain-Driven Design (DDD)
-- REST API
+Учебный REST API на .NET 8 для учёта животных и вольеров, регистрации переводов между вольерами, расписания кормления и статистики. Проект использует Clean Architecture и Domain-Driven Design.
 
 ## Требования
 
@@ -16,8 +13,8 @@
 
 1. Клонируйте репозиторий:
 ```bash
-git clone <repository-url>
-cd ZooManagement
+git clone https://github.com/Kleshny77/dotnet-zoo-management-api.git
+cd dotnet-zoo-management-api
 ```
 
 2. Восстановите зависимости:
